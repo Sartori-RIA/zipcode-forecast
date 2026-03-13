@@ -24,7 +24,7 @@ group :development, :test do
   gem "bundler-audit", require: false
   gem "byebug"
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
-  gem "rspec-rails", "~> 8.0.0"
+  gem "rspec-rails", "~> 8.0.4"
   gem "rubocop-rails-omakase", require: false
 end
 
