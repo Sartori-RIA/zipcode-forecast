@@ -36,5 +36,5 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
   gem "vcr", "~> 6.4"
-  gem "webmock", "~> 3.26", ">= 3.26.1"
+  gem "webmock", "~> 3.26"
 end
